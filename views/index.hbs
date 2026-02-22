@@ -1,0 +1,41 @@
+<header>
+  <h1>{{name}}</h1>
+  <div class="title">{{title}}</div>
+  <div class="contact-info">
+    <span>{{email}}</span>
+    <span>{{phone}}</span>
+    <span>{{location}}</span>
+  </div>
+</header>
+
+{{#if summary}}
+  <section>
+    <h2>Professional Summary</h2>
+    <p class="summary">{{summary}}</p>
+  </section>
+{{/if}}
+
+{{#if experience}}
+  <section>
+    <h2>Work Experience</h2>
+    {{#each experience}}
+      {{> experience-item this}}
+    {{/each}}
+  </section>
+{{/if}}
+
+{{#if skills}}
+  <section>
+    <h2>Skills</h2>
+    {{> skills-section skills}}
+  </section>
+{{/if}}
+
+{{#if education}}
+  <section>
+    <h2>Education</h2>
+    {{#each education}}
+      {{> education-item this}}
+    {{/each}}
+  </section>
+{{/if}}

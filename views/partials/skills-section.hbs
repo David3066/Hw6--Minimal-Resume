@@ -1,0 +1,45 @@
+<div class="skills-container">
+  <div class="skill-category">
+    <h3>Languages</h3>
+    <ul class="skill-list">
+      {{#each skills}}
+        {{#if (eq category "Languages")}}
+          <li>{{name}}</li>
+        {{/if}}
+      {{/each}}
+    </ul>
+  </div>
+
+  <div class="skill-category">
+    <h3>Backend</h3>
+    <ul class="skill-list">
+      {{#each skills}}
+        {{#if (eq category "Backend")}}
+          <li>{{name}}</li>
+        {{/if}}
+      {{/each}}
+    </ul>
+  </div>
+
+  <div class="skill-category">
+    <h3>Frontend</h3>
+    <ul class="skill-list">
+      {{#each skills}}
+        {{#if (eq category "Frontend")}}
+          <li>{{name}}</li>
+        {{/if}}
+      {{/each}}
+    </ul>
+  </div>
+
+  <div class="skill-category">
+    <h3>Databases</h3>
+    <ul class="skill-list">
+      {{#each skills}}
+        {{#if (eq category "Databases")}}
+          <li>{{name}}</li>
+        {{/if}}
+      {{/each}}
+    </ul>
+  </div>
+</div>

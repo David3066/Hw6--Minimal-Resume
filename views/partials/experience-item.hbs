@@ -1,0 +1,24 @@
+<div class="experience-item">
+  <div class="job-header">
+    <div>
+      <div class="job-title">{{position}}</div>
+      <div class="company">{{company}}</div>
+    </div>
+    <div class="job-dates">
+      {{startDate}} - 
+      {{#isCurrent isCurrent}}
+        <span class="current">Present</span>
+      {{else}}
+        {{endDate}}
+      {{/isCurrent}}
+    </div>
+  </div>
+  
+  {{#if responsibilities}}
+    <ul class="responsibilities">
+      {{#each responsibilities}}
+        <li>{{this}}</li>
+      {{/each}}
+    </ul>
+  {{/if}}
+</div>

@@ -1,0 +1,16 @@
+{
+  "name": "resume-app",
+  "version": "1.0.0",
+  "description": "Simple resume application using Express and Handlebars",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["express", "handlebars", "resume"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-handlebars": "^7.0.0"
+  }
+}
